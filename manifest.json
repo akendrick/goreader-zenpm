@@ -1,0 +1,30 @@
+{
+  "schema_version": "1",
+  "repo": {
+    "id": "goreader",
+    "name": "GOReader",
+    "url": "https://akendrick.github.io/goreader-zenpm/"
+  },
+  "packages": [
+    {
+      "id": "goreader",
+      "name": "GOReader",
+      "version": "0.2.6-beta",
+      "description": "Go (weiqi / baduk) for KOReader: interactive diagrams in Go books, SGF review and recording, play the computer, Dragon Go Server and OGS. Beta.",
+      "author": "akendrick",
+      "category": "games",
+      "platforms": [
+        "koreader"
+      ],
+      "dependencies": [],
+      "size": "353071",
+      "source": "https://github.com/akendrick/goreader.koplugin",
+      "source_asset": "goreader.koplugin.zip",
+      "source_type": "release",
+      "published_at": "2026-12-19T01:37:20Z",
+      "readme_url": "packages/koreader/goreader.koplugin/README.md",
+      "release_notes_url": "packages/koreader/goreader.koplugin/RELEASE_NOTES.md",
+      "versions_url": "packages/koreader/goreader.koplugin/versions.json"
+    }
+  ]
+}
