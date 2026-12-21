@@ -9,7 +9,7 @@
     {
       "id": "goreader",
       "name": "GOReader",
-      "version": "0.2.6-beta",
+      "version": "0.2.7-beta",
       "description": "Go (weiqi / baduk) for KOReader: interactive diagrams in Go books, SGF review and recording, play the computer, Dragon Go Server and OGS. Beta.",
       "author": "akendrick",
       "category": "games",
@@ -17,11 +17,11 @@
         "koreader"
       ],
       "dependencies": [],
-      "size": "353071",
+      "size": "386857",
       "source": "https://github.com/akendrick/goreader.koplugin",
       "source_asset": "goreader.koplugin.zip",
       "source_type": "release",
-      "published_at": "2026-12-19T01:37:20Z",
+      "published_at": "2026-12-21T03:16:07Z",
       "readme_url": "packages/koreader/goreader.koplugin/README.md",
       "release_notes_url": "packages/koreader/goreader.koplugin/RELEASE_NOTES.md",
       "versions_url": "packages/koreader/goreader.koplugin/versions.json"

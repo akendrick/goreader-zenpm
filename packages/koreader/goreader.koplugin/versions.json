@@ -1,6 +1,18 @@
 {
  "releases": [
   {
+   "tag_name": "v0.2.7-beta",
+   "name": "GOReader 0.2.7-beta",
+   "assets": [
+    {
+     "name": "goreader.koplugin.zip",
+     "url": "https://github.com/akendrick/goreader.koplugin/releases/download/v0.2.7-beta/goreader.koplugin.zip",
+     "size": 386857,
+     "digest": "sha256:6d6f04dbb0cf3fe0c8d417357fd31d89d0876f5025b9eb71dc84b3a763ce624d"
+    }
+   ]
+  },
+  {
    "tag_name": "v0.2.6-beta",
    "name": "GOReader 0.2.6-beta",
    "assets": [
