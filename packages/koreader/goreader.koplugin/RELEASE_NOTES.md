@@ -10,6 +10,6 @@ A bug fix on 0.2.7-beta.
 * Back, Home and the menu work while your games are being checked (the games are checked one at a time).
 * When the network drops, the other games are shown from the saved copies instead of each download failing in turn.
 
-Tested with desk tests only so far.
+Tested with desk tests, and the DGS fix on a Kobo Elipsa 2E.
 
 License: AGPL-3.0.
