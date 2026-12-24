@@ -2,14 +2,26 @@
 
 Beta release. Copy the `goreader.koplugin` folder from the zip into `koreader/plugins/` and restart KOReader.
 
-A bug fix on 0.2.7-beta.
-
 **Dragon Go Server**
 
-* **Fixed: DGS came back over other pages.** After opening DGS, going on to Go books or another page could bring the DGS page back a few seconds later, more than once, and leaving did not seem to work. Leaving DGS now cancels whatever it was still doing.
-* Back, Home and the menu work while your games are being checked (the games are checked one at a time).
-* When the network drops, the other games are shown from the saved copies instead of each download failing in turn.
+* Messages: a bar above your games when there is something new; read, reply, accept or decline, mark as read and delete. Board diagrams in messages are drawn.
+* Its own corner menu (Kobo Elipsa 2E): Mail, Past games (view, or save to KIFU) and Add game.
 
-Tested with desk tests, and the DGS fix on a Kobo Elipsa 2E.
+**OGS** (Kobo Elipsa 2E)
+
+* The OGS tile opens your running games as boards, with Find a game, Watch, Chat, Past games and Sign in or out in the corner menu.
+
+**Elsewhere**
+
+* A Wi-Fi switch at the top of the Dragon Go Server and OGS pages (Kobo Elipsa 2E). Home on those pages leaves for KOReader's main page.
+* Connection test now reports on the network and keeps the report in `.goreader/network-report.txt`.
+* The Go book corner is GOReader's menu icon.
+* Saved games review on the Elipsa: the board uses the full width.
+* Forma: the Elipsa's design can be chosen with `"device.layout": "large"` in `.goreader/settings.json`.
+
+**Not yet confirmed**
+
+* Tested with desk tests. The message actions, past games, the OGS page and the network report have not been confirmed against the live servers or a live network.
+* On our Elipsa 2E, name lookups sometimes fail after Wi-Fi comes up; restarting KOReader has helped. If it happens to you, run Settings > More > Connection test.
 
 License: AGPL-3.0.
